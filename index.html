@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Quiz Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start">
+        <button onclick="startQuiz()">
+            Start Quiz
+        </button>
+
+    </div>
+
+<div class="quiz-container" id="Quiz">
+  <h2>JavaScript Quiz</h2>
+  <div id="timer">Time: 10</div>
+  <p id="question"></p>
+  <button class="option" onclick="checkAnswer(0)" id="opt0"></button>
+  <button class="option" onclick="checkAnswer(1)" id="opt1"></button>
+  <button class="option" onclick="checkAnswer(2)" id="opt2"></button>
+  <button class="option" onclick="checkAnswer(3)" id="opt3"></button>
+  <button id="nextBtn" onclick="nextQuestion()">Next</button>
+  <div id="result"></div>
+  <button id="retryBtn" onclick="retryQuiz()" style="display:none;">Try Again</button>
+</div>
+<script src="JavaScript.js"></script>
+</body>
+</html>
